@@ -1,0 +1,19 @@
+# Secrets — never commit real credentials
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build / runtime artifacts
+*.exe
+*.out
+banking
+accounts.dat
+transactions.dat
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
